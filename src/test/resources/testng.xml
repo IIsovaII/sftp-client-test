@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SFTP client test suite">
+    <test name="unit tests">
+        <classes>
+            <class name="org.example.unit.ValidationTest"/>
+            <class name="org.example.unit.ArgumentsTest"/>
+            <class name="org.example.unit.DomainIpRecordTest"/>
+        </classes>
+    </test>
+</suite>

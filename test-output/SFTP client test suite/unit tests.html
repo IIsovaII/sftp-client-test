@@ -1,0 +1,437 @@
+<html>
+<head>
+<title>TestNG:  unit tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>unit tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>65/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sun Aug 31 21:57:40 GMT+07:00 2025</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (50 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 0, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters:    , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ArgumentsTest.testArgumentsInequality()'><b>testArgumentsInequality</b><br>Test class: org.example.unit.ArgumentsTest</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ArgumentsTest@7494f96a</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: normal_password, normal_password, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 123.example.com, 123.example.com, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@1b11171f</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: null, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: <example.com, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: P@ssw0rd!, P@ssw0rd!, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters:    , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass>word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john#smith, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: not_a_number, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: ex$ample.com, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: -1, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john_smith, john_smith, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: -john, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@1151e434</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters:    , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters:    , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: null, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@2dc54ad4</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateAndSanitizeArguments_NullArgs()'><b>testValidateAndSanitizeArguments_NullArgs</b><br>Test class: org.example.unit.ValidationTest</td>
+<td><div><pre>java.lang.NullPointerException: Cannot read the array length because &quot;args&quot; is null
+	at org.example.Validator.validateAndSanitizeArguments(Validator.java:15)
+	at org.example.unit.ValidationTest.testValidateAndSanitizeArguments_NullArgs(ValidationTest.java:195)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.example.TestRunner.main(TestRunner.java:87)
+... Removed 22 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace842179210", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace842179210'><pre>java.lang.NullPointerException: Cannot read the array length because &quot;args&quot; is null
+	at org.example.Validator.validateAndSanitizeArguments(Validator.java:15)
+	at org.example.unit.ValidationTest.testValidateAndSanitizeArguments_NullArgs(ValidationTest.java:195)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.example.TestRunner.main(TestRunner.java:87)
+</pre></div></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: Test123, Test123, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@6bd61f98</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@48aca48b</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: localhost, localhost, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: password123, password123, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 65536, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: null, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass&word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass;word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 2222, 2222, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass|word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john smith, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john.smith, john.smith, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: example.com;, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: JOHN, JOHN, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 1234, 1234, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 1, 1, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: example com, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateAndSanitizeArguments_ValidArgs()'><b>testValidateAndSanitizeArguments_ValidArgs</b><br>Test class: org.example.unit.ValidationTest</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@13fd2ccd</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ArgumentsTest.testArgumentsClass()'><b>testArgumentsClass</b><br>Test class: org.example.unit.ArgumentsTest</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ArgumentsTest@7494f96a</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: @#$%, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john., null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass<word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: john, john, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: @#$%, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: test-example.com, test-example.com, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ArgumentsTest.testArgumentsEquality()'><b>testArgumentsEquality</b><br>Test class: org.example.unit.ArgumentsTest</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ArgumentsTest@7494f96a</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@b9b00e0</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@506ae4d4</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: экзампле.ком, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: 65535, 65535, true</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateHost()'><b>testValidateHost</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: null, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testNegativeArgumentsTestCases()'><b>testNegativeArgumentsTestCases</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: [Ljava.lang.String;@7d4f9aae</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidateUsername()'><b>testValidateUsername</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: @#$%, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePassword()'><b>testValidatePassword</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: pass$word, null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+<tr>
+<td title='org.example.unit.ValidationTest.testValidatePort()'><b>testValidatePort</b><br>Test class: org.example.unit.ValidationTest<br>Parameters: , null, false</td>
+<td></td>
+<td>0</td>
+<td>org.example.unit.ValidationTest@5b94b04d</td></tr>
+</table><p>
+</body>
+</html>

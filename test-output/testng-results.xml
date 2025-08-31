@@ -1,0 +1,1162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="65" passed="65" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-31T21:57:40 GMT+07:00" name="SFTP client test suite" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="50">
+    <groups>
+    </groups>
+    <test started-at="2025-08-31T21:57:40 GMT+07:00" name="unit tests" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="50">
+      <class name="org.example.unit.ValidationTest">
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@6bd61f98]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@1b11171f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@1151e434]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@2dc54ad4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@48aca48b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@13fd2ccd]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@b9b00e0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@506ae4d4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testNegativeArgumentsTestCases([Ljava.lang.String;)[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testNegativeArgumentsTestCases" data-provider="negativeArgumentsTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[Ljava.lang.String;@7d4f9aae]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeArgumentsTestCases -->
+        <test-method signature="testValidateAndSanitizeArguments_NullArgs()[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateAndSanitizeArguments_NullArgs" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="1" status="PASS">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot read the array length because "args" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot read the array length because "args" is null
+at org.example.Validator.validateAndSanitizeArguments(Validator.java:15)
+at org.example.unit.ValidationTest.testValidateAndSanitizeArguments_NullArgs(ValidationTest.java:195)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.example.TestRunner.main(TestRunner.java:87)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateAndSanitizeArguments_NullArgs -->
+        <test-method signature="testValidateAndSanitizeArguments_ValidArgs()[pri:1, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateAndSanitizeArguments_ValidArgs" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateAndSanitizeArguments_ValidArgs -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[localhost]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[localhost]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[123.example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123.example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[example.com;]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test-example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test-example.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[<example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ex$ample.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[example com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@#$%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[экзампле.ком]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidateHost(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidateHost" data-provider="hostTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateHost -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[normal_password]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[normal_password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[P@ssw0rd!]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[P@ssw0rd!]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass;word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass&word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass|word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass$word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass>word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pass<word]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePassword(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePassword" data-provider="passwordTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePassword -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2222]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2222]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[65535]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[65535]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[not_a_number]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[65536]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:40 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:40 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@#$%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[john]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidatePort(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidatePort" data-provider="portTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidatePort -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john_smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[john_smith]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john.smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[john.smith]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[JOHN]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[JOHN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1234]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john#smith]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-john]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john.]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[@#$%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[   ]]>
+              </value>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+        <test-method signature="testValidateUsername(java.lang.String,java.lang.String,boolean)[pri:2, instance:org.example.unit.ValidationTest@5b94b04d]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testValidateUsername" data-provider="usernameTestCases" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value is-null="true"/>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidateUsername -->
+      </class> <!-- org.example.unit.ValidationTest -->
+      <class name="org.example.unit.ArgumentsTest">
+        <test-method signature="testArgumentsClass()[pri:0, instance:org.example.unit.ArgumentsTest@7494f96a]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testArgumentsClass" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testArgumentsClass -->
+        <test-method signature="testArgumentsInequality()[pri:0, instance:org.example.unit.ArgumentsTest@7494f96a]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testArgumentsInequality" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testArgumentsInequality -->
+        <test-method signature="testArgumentsEquality()[pri:0, instance:org.example.unit.ArgumentsTest@7494f96a]" started-at="2025-08-31T21:57:41 GMT+07:00" name="testArgumentsEquality" finished-at="2025-08-31T21:57:41 GMT+07:00" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testArgumentsEquality -->
+      </class> <!-- org.example.unit.ArgumentsTest -->
+    </test> <!-- unit tests -->
+  </suite> <!-- SFTP client test suite -->
+</testng-results>
